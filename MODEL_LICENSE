@@ -1,0 +1,48 @@
+# OV-DEIM Model Weight License
+
+The pre-trained model checkpoints (weights) for OV-DEIM-S, OV-DEIM-M, and OV-DEIM-L
+are released under the **Creative Commons Attribution-NonCommercial 4.0 International
+(CC BY-NC 4.0)** license.
+
+## Summary
+
+You are free to:
+- **Share** — copy and redistribute the model weights in any medium or format
+- **Adapt** — remix, transform, and build upon the model weights (including format
+  conversion, e.g., ONNX, TensorRT, CoreML)
+- **Redistribute** converted/quantized/adapted versions
+
+Under the following terms:
+- **Attribution** — You must give appropriate credit to the OV-DEIM authors, provide
+  a link to the license, and indicate if changes were made.
+- **NonCommercial** — You may not use the model weights for commercial purposes.
+
+## Full License
+
+The full legal code of CC BY-NC 4.0 is available at:
+https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+## Citation
+
+If you use these model weights in your research, please cite:
+
+```
+@misc{wang2026ovdeim,
+      title={OV-DEIM: Real-time DETR-Style Open-Vocabulary Object Detection with GridSynthetic Augmentation},
+      author={Leilei Wang and Longfei Liu and Xi Shen and Xuanlong Yu and Ying Tiffany He and Fei Richard Yu and Yingyi Chen},
+      year={2026},
+      eprint={2603.07022},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2603.07022},
+}
+```
+
+## Note on Upstream Components
+
+These model weights incorporate or are derived from pre-trained weights of:
+
+- **DINOv3** (CC BY-NC 4.0) — vision backbone
+
+The CC BY-NC 4.0 license for OV-DEIM weights is compatible with the upstream
+DINOv3 backbone license. Users must also comply with the DINOv3 license terms.

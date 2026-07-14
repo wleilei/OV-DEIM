@@ -280,9 +280,9 @@ class ObjectResize(nn.Module):
         return resized_img, resized_bboxes
 
 class KeepRatioResize(nn.Module):
-    '''This code is adapted from the YOLOv5KeepRatioResize class in MMYolo:
+    '''This code is inspired by the KeepRatioResize in MMYolo:
     https://github.com/open-mmlab/mmyolo/blob/main/mmyolo/datasets/transforms/transforms.py
-    
+
     This class implements aspect ratio preserving resizing, which resizes an image to fit within a target size
     while maintaining its original aspect ratio. The resizing process:
     1. Calculates a scale factor based on the target size and original image dimensions
@@ -335,9 +335,9 @@ class KeepRatioResize(nn.Module):
         return img, targets
     
 class LetterResize(nn.Module):
-    '''This code is adapted from the YOLOv5LetterResize class in MMYolo:
+    '''This code is inspired by the LetterResize in MMYolo:
     https://github.com/open-mmlab/mmyolo/blob/main/mmyolo/datasets/transforms/transforms.py
-    
+
     This class implements letterbox resizing, which resizes an image to a target size while maintaining its aspect ratio.
     The resizing is done by:
     1. Scaling the image to fit within the target size while preserving aspect ratio
@@ -429,7 +429,7 @@ class LetterResize(nn.Module):
     
 class RandomAffine(nn.Module):
     """
-    This code is adapted from the YOLOv5RandomAffine class in MMYolo:
+    This code is inspired by the RandomAffine in MMYolo:
     https://github.com/open-mmlab/mmyolo/blob/main/mmyolo/datasets/transforms/transforms.py
     Manual implementation of Random affine transform similar to YOLOv5/v8.
     Applies rotation, translation, scaling, and shear using OpenCV.
@@ -1180,7 +1180,7 @@ class Mixup(nn.Module):
 
 
 class MultiModalMoasic(nn.Module):
-    '''This code is a modified version of the MultiModalMosaic in YOLO-World:
+    '''This code is inspired by the MultiModalMosaic in YOLO-World:
     https://github.com/AILab-CVC/YOLO-World/blob/master/yolo_world/datasets/transformers/mm_mix_img_transforms.py
 
     '''

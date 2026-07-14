@@ -20,6 +20,7 @@ Real-time open-vocabulary object detection faces two key challenges: achieving h
 * [2. Quick Start](#2-quick-start)
 * [3. Acknowledgement](#3-acknowledgement)
 * [4. Citation](#4-citation)
+* [5. License](#5-license)
 
 ## 1. Performance 
 ### Zero-shot detection evaluation on LVIS
@@ -116,3 +117,8 @@ The code base is built with [YOLO-World](https://github.com/AILab-CVC/YOLO-World
 }
 ```
 
+## 5. License
+
+- **Code**: Released under the [Apache License 2.0](LICENSE).
+- **Model Weights**: Released under [CC BY-NC 4.0](MODEL_LICENSE).
+- **Third-Party Attributions**: See [THIRD_PARTY.md](THIRD_PARTY.md) for upstream project licenses and attributions.
